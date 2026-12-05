@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meteo Laste</title>
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f1f5f9" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Meteo Laste">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/uPlot.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Trento Laste</h1>
+      <div id="updated" class="muted">Caricamento…</div>
+    </div>
+    <button id="refresh" aria-label="Aggiorna">⟳</button>
+  </header>
+
+  <div id="banner" hidden></div>
+
+  <main>
+    <section id="tab-now" class="tab active">
+      <div class="hero">
+        <div id="temp" class="temp">—</div>
+        <div class="minmax"><span>min <b id="tmin">—</b></span><span>max <b id="tmax">—</b></span></div>
+      </div>
+      <div class="grid">
+        <div class="card"><div class="label">Pioggia oggi</div><div class="value"><span id="rain">—</span><small> mm</small></div></div>
+        <div class="card"><div class="label">Umidità</div><div class="value"><span id="rh">—</span><small> %</small></div></div>
+        <div class="card wide">
+          <div class="label">Vento</div>
+          <div class="wind">
+            <svg id="arrow" viewBox="0 0 40 40" width="48" height="48" aria-hidden="true"><circle cx="20" cy="20" r="18" class="ring"/><path d="M20 6 L27 30 L20 25 L13 30 Z" class="needle"/></svg>
+            <div>
+              <div class="value"><span id="wind">—</span><small> km/h</small> <span id="wdir" class="muted"></span></div>
+              <div class="muted">raffica <span id="gust">—</span> km/h</div>
+            </div>
+          </div>
+        </div>
+        <div class="card wide"><div class="label">Radiazione solare</div><div class="value"><span id="rad">—</span><small> W/m²</small></div></div>
+      </div>
+      <p class="source muted">Dati: <a href="https://www.meteotrentino.it" target="_blank" rel="noopener">Meteotrentino</a> · stazione T0129</p>
+    </section>
+
+    <section id="tab-charts" class="tab">
+      <h2>Temperatura <small>°C</small></h2><div class="chart" id="c-temp"></div>
+      <h2>Pioggia <small>mm / 15 min</small></h2><div class="chart" id="c-rain"></div>
+      <h2>Umidità <small>%</small></h2><div class="chart" id="c-rh"></div>
+      <h2>Vento <small>km/h</small></h2><div class="chart" id="c-wind"></div>
+      <h2>Radiazione <small>W/m²</small></h2><div class="chart" id="c-rad"></div>
+    </section>
+  </main>
+
+  <nav>
+    <button data-tab="tab-now" class="active">🌡️<span>Ora</span></button>
+    <button data-tab="tab-charts">📈<span>Grafici</span></button>
+  </nav>
+
+  <script src="vendor/uPlot.iife.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
