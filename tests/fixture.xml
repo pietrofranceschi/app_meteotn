@@ -1,0 +1,3767 @@
+<?xml version="1.0" encoding="utf-8"?>
+<datiOggi xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.meteotrentino.it/">
+  <data>2026/12/05</data>
+  <tmin>-1.3</tmin>
+  <tmax>7.7</tmax>
+  <rain>0</rain>
+  <temperature>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T00:00:00</data>
+      <temperatura>1.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T00:15:00</data>
+      <temperatura>1.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T00:30:00</data>
+      <temperatura>0.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T00:45:00</data>
+      <temperatura>1.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T01:00:00</data>
+      <temperatura>1.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T01:15:00</data>
+      <temperatura>0.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T01:30:00</data>
+      <temperatura>0.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T01:45:00</data>
+      <temperatura>0.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T02:00:00</data>
+      <temperatura>0.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T02:15:00</data>
+      <temperatura>0.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T02:30:00</data>
+      <temperatura>0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T02:45:00</data>
+      <temperatura>0.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T03:00:00</data>
+      <temperatura>0.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T03:15:00</data>
+      <temperatura>0.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T03:30:00</data>
+      <temperatura>0.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T03:45:00</data>
+      <temperatura>0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T04:00:00</data>
+      <temperatura>-0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T04:15:00</data>
+      <temperatura>-0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T04:30:00</data>
+      <temperatura>-0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T04:45:00</data>
+      <temperatura>0.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T05:00:00</data>
+      <temperatura>0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T05:15:00</data>
+      <temperatura>0</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T05:30:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T05:45:00</data>
+      <temperatura>0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T06:00:00</data>
+      <temperatura>0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T06:15:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T06:30:00</data>
+      <temperatura>-0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T06:45:00</data>
+      <temperatura>-0.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T07:00:00</data>
+      <temperatura>-0.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T07:15:00</data>
+      <temperatura>-0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T07:30:00</data>
+      <temperatura>-0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T07:45:00</data>
+      <temperatura>0</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T08:00:00</data>
+      <temperatura>-0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T08:15:00</data>
+      <temperatura>-0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T08:30:00</data>
+      <temperatura>-0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T08:45:00</data>
+      <temperatura>-0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T09:00:00</data>
+      <temperatura>-0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T09:15:00</data>
+      <temperatura>0</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T09:30:00</data>
+      <temperatura>0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T09:45:00</data>
+      <temperatura>1.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T10:00:00</data>
+      <temperatura>2.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T10:15:00</data>
+      <temperatura>2.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T10:30:00</data>
+      <temperatura>2.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T10:45:00</data>
+      <temperatura>2.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T11:00:00</data>
+      <temperatura>3.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T11:15:00</data>
+      <temperatura>3.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T11:30:00</data>
+      <temperatura>4.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T11:45:00</data>
+      <temperatura>4.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T12:00:00</data>
+      <temperatura>4.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T12:15:00</data>
+      <temperatura>5.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T12:30:00</data>
+      <temperatura>5.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T12:45:00</data>
+      <temperatura>5.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T13:00:00</data>
+      <temperatura>6.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T13:15:00</data>
+      <temperatura>6.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T13:30:00</data>
+      <temperatura>6.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T13:45:00</data>
+      <temperatura>6.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T14:00:00</data>
+      <temperatura>7.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T14:15:00</data>
+      <temperatura>7.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T14:30:00</data>
+      <temperatura>7.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T14:45:00</data>
+      <temperatura>7.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T15:00:00</data>
+      <temperatura>7.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T15:15:00</data>
+      <temperatura>7.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T15:30:00</data>
+      <temperatura>6.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T15:45:00</data>
+      <temperatura>6.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T16:00:00</data>
+      <temperatura>6.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T16:15:00</data>
+      <temperatura>5.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T16:30:00</data>
+      <temperatura>5.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T16:45:00</data>
+      <temperatura>4.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T17:00:00</data>
+      <temperatura>4.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T17:15:00</data>
+      <temperatura>4.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T17:30:00</data>
+      <temperatura>4.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T17:45:00</data>
+      <temperatura>3.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T18:00:00</data>
+      <temperatura>3.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T18:15:00</data>
+      <temperatura>3.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T18:30:00</data>
+      <temperatura>3.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T18:45:00</data>
+      <temperatura>3.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T19:00:00</data>
+      <temperatura>3.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T19:15:00</data>
+      <temperatura>2.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T19:30:00</data>
+      <temperatura>2.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T19:45:00</data>
+      <temperatura>2.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T20:00:00</data>
+      <temperatura>2.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T20:15:00</data>
+      <temperatura>2.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T20:30:00</data>
+      <temperatura>2.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T20:45:00</data>
+      <temperatura>2.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T21:00:00</data>
+      <temperatura>1.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T21:15:00</data>
+      <temperatura>2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T21:30:00</data>
+      <temperatura>1.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T21:45:00</data>
+      <temperatura>2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T22:00:00</data>
+      <temperatura>2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T22:15:00</data>
+      <temperatura>1.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T22:30:00</data>
+      <temperatura>1.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T22:45:00</data>
+      <temperatura>1.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T23:00:00</data>
+      <temperatura>1.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T23:15:00</data>
+      <temperatura>1.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T23:30:00</data>
+      <temperatura>1.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-04T23:45:00</data>
+      <temperatura>1.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T00:00:00</data>
+      <temperatura>1.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T00:15:00</data>
+      <temperatura>1.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T00:30:00</data>
+      <temperatura>1.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T00:45:00</data>
+      <temperatura>1.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T01:00:00</data>
+      <temperatura>1.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T01:15:00</data>
+      <temperatura>0.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T01:30:00</data>
+      <temperatura>0.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T01:45:00</data>
+      <temperatura>0.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T02:00:00</data>
+      <temperatura>1.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T02:15:00</data>
+      <temperatura>1.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T02:30:00</data>
+      <temperatura>1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T02:45:00</data>
+      <temperatura>0.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T03:00:00</data>
+      <temperatura>1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T03:15:00</data>
+      <temperatura>1.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T03:30:00</data>
+      <temperatura>0.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T03:45:00</data>
+      <temperatura>0.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T04:00:00</data>
+      <temperatura>-0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T04:15:00</data>
+      <temperatura>0</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T04:30:00</data>
+      <temperatura>0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T04:45:00</data>
+      <temperatura>0.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T05:00:00</data>
+      <temperatura>0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T05:15:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T05:30:00</data>
+      <temperatura>0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T05:45:00</data>
+      <temperatura>0.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T06:00:00</data>
+      <temperatura>0</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T06:15:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T06:30:00</data>
+      <temperatura>0.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T06:45:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T07:00:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T07:15:00</data>
+      <temperatura>-0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T07:30:00</data>
+      <temperatura>0.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T07:45:00</data>
+      <temperatura>0.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T08:00:00</data>
+      <temperatura>-0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T08:15:00</data>
+      <temperatura>-0.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T08:30:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T08:45:00</data>
+      <temperatura>-0.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T09:00:00</data>
+      <temperatura>0.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T09:15:00</data>
+      <temperatura>0</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T09:30:00</data>
+      <temperatura>0</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T09:45:00</data>
+      <temperatura>1.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T10:00:00</data>
+      <temperatura>1.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T10:15:00</data>
+      <temperatura>2.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T10:30:00</data>
+      <temperatura>2.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T10:45:00</data>
+      <temperatura>3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T11:00:00</data>
+      <temperatura>2.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T11:15:00</data>
+      <temperatura>3.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T11:30:00</data>
+      <temperatura>4.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T11:45:00</data>
+      <temperatura>4.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T12:00:00</data>
+      <temperatura>4.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T12:15:00</data>
+      <temperatura>5.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T12:30:00</data>
+      <temperatura>5.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T12:45:00</data>
+      <temperatura>5.4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T13:00:00</data>
+      <temperatura>5.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T13:15:00</data>
+      <temperatura>6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T13:30:00</data>
+      <temperatura>6.7</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T13:45:00</data>
+      <temperatura>6.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T14:00:00</data>
+      <temperatura>6.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T14:15:00</data>
+      <temperatura>6.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T14:30:00</data>
+      <temperatura>7.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T14:45:00</data>
+      <temperatura>6.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T15:00:00</data>
+      <temperatura>7.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T15:15:00</data>
+      <temperatura>7.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T15:30:00</data>
+      <temperatura>6.2</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T15:45:00</data>
+      <temperatura>5.9</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T16:00:00</data>
+      <temperatura>5.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T16:15:00</data>
+      <temperatura>5.5</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T16:30:00</data>
+      <temperatura>5.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T16:45:00</data>
+      <temperatura>4.8</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T17:00:00</data>
+      <temperatura>4.6</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T17:15:00</data>
+      <temperatura>4.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T17:30:00</data>
+      <temperatura>4.3</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T17:45:00</data>
+      <temperatura>4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T18:00:00</data>
+      <temperatura>4.1</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T18:15:00</data>
+      <temperatura>4</temperatura>
+    </temperatura_aria>
+    <temperatura_aria UM="°C">
+      <data>2026-12-05T18:30:00</data>
+      <temperatura>3.9</temperatura>
+    </temperatura_aria>
+  </temperature>
+  <precipitazioni>
+    <precipitazione UM="mm">
+      <data>2026-12-04T00:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T00:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T00:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T00:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T01:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T01:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T01:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T01:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T02:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T02:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T02:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T02:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T03:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T03:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T03:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T03:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T04:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T04:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T04:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T04:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T05:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T05:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T05:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T05:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T06:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T06:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T06:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T06:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T07:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T07:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T07:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T07:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T08:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T08:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T08:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T08:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T09:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T09:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T09:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T09:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T10:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T10:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T10:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T10:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T11:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T11:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T11:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T11:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T12:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T12:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T12:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T12:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T13:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T13:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T13:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T13:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T14:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T14:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T14:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T14:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T15:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T15:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T15:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T15:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T16:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T16:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T16:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T16:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T17:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T17:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T17:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T17:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T18:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T18:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T18:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T18:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T19:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T19:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T19:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T19:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T20:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T20:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T20:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T20:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T21:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T21:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T21:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T21:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T22:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T22:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T22:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T22:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T23:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T23:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T23:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-04T23:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T00:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T00:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T00:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T00:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T01:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T01:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T01:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T01:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T02:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T02:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T02:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T02:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T03:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T03:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T03:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T03:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T04:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T04:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T04:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T04:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T05:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T05:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T05:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T05:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T06:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T06:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T06:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T06:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T07:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T07:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T07:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T07:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T08:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T08:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T08:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T08:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T09:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T09:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T09:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T09:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T10:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T10:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T10:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T10:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T11:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T11:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T11:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T11:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T12:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T12:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T12:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T12:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T13:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T13:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T13:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T13:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T14:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T14:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T14:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T14:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T15:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T15:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T15:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T15:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T16:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T16:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T16:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T16:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T17:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T17:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T17:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T17:45:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T18:00:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T18:15:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+    <precipitazione UM="mm">
+      <data>2026-12-05T18:30:00</data>
+      <pioggia>0</pioggia>
+    </precipitazione>
+  </precipitazioni>
+  <venti>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T00:00:00</data>
+      <v>1.7</v>
+      <vmax>2.6</vmax>
+      <d>46</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T00:15:00</data>
+      <v>1.8</v>
+      <vmax>3</vmax>
+      <d>23</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T00:30:00</data>
+      <v>1.8</v>
+      <vmax>2.6</vmax>
+      <d>41</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T00:45:00</data>
+      <v>2.1</v>
+      <vmax>3.5</vmax>
+      <d>30</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T01:00:00</data>
+      <v>2.3</v>
+      <vmax>3.3</vmax>
+      <d>19</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T01:15:00</data>
+      <v>1.9</v>
+      <vmax>2.9</vmax>
+      <d>39</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T01:30:00</data>
+      <v>1.8</v>
+      <vmax>2.6</vmax>
+      <d>34</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T01:45:00</data>
+      <v>1.8</v>
+      <vmax>3.3</vmax>
+      <d>21</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T02:00:00</data>
+      <v>1.9</v>
+      <vmax>2.4</vmax>
+      <d>36</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T02:15:00</data>
+      <v>1.6</v>
+      <vmax>3.4</vmax>
+      <d>25</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T02:30:00</data>
+      <v>2</v>
+      <vmax>2.8</vmax>
+      <d>53</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T02:45:00</data>
+      <v>1.9</v>
+      <vmax>2.8</vmax>
+      <d>40</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T03:00:00</data>
+      <v>1.7</v>
+      <vmax>2.3</vmax>
+      <d>42</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T03:15:00</data>
+      <v>1.4</v>
+      <vmax>2.9</vmax>
+      <d>5</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T03:30:00</data>
+      <v>1.6</v>
+      <vmax>2.8</vmax>
+      <d>12</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T03:45:00</data>
+      <v>1.5</v>
+      <vmax>2.9</vmax>
+      <d>41</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T04:00:00</data>
+      <v>1.1</v>
+      <vmax>2</vmax>
+      <d>26</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T04:15:00</data>
+      <v>1.5</v>
+      <vmax>2</vmax>
+      <d>46</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T04:30:00</data>
+      <v>1.7</v>
+      <vmax>3</vmax>
+      <d>28</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T04:45:00</data>
+      <v>2.3</v>
+      <vmax>3.7</vmax>
+      <d>352</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T05:00:00</data>
+      <v>1.6</v>
+      <vmax>3.4</vmax>
+      <d>14</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T05:15:00</data>
+      <v>1.6</v>
+      <vmax>2.4</vmax>
+      <d>18</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T05:30:00</data>
+      <v>2.1</v>
+      <vmax>3.6</vmax>
+      <d>21</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T05:45:00</data>
+      <v>1.6</v>
+      <vmax>2.7</vmax>
+      <d>2</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T06:00:00</data>
+      <v>2.1</v>
+      <vmax>3.7</vmax>
+      <d>1</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T06:15:00</data>
+      <v>1.8</v>
+      <vmax>3.2</vmax>
+      <d>26</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T06:30:00</data>
+      <v>1.8</v>
+      <vmax>2.2</vmax>
+      <d>33</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T06:45:00</data>
+      <v>1.5</v>
+      <vmax>3.2</vmax>
+      <d>34</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T07:00:00</data>
+      <v>1.9</v>
+      <vmax>2.4</vmax>
+      <d>43</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T07:15:00</data>
+      <v>1.5</v>
+      <vmax>2.8</vmax>
+      <d>11</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T07:30:00</data>
+      <v>1.8</v>
+      <vmax>2.5</vmax>
+      <d>20</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T07:45:00</data>
+      <v>2.6</v>
+      <vmax>4.2</vmax>
+      <d>0</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T08:00:00</data>
+      <v>1.8</v>
+      <vmax>3</vmax>
+      <d>2</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T08:15:00</data>
+      <v>1.4</v>
+      <vmax>2.3</vmax>
+      <d>8</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T08:30:00</data>
+      <v>1.4</v>
+      <vmax>2.1</vmax>
+      <d>19</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T08:45:00</data>
+      <v>1.3</v>
+      <vmax>3.6</vmax>
+      <d>1</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T09:00:00</data>
+      <v>1.7</v>
+      <vmax>3.4</vmax>
+      <d>347</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T09:15:00</data>
+      <v>2</v>
+      <vmax>3.8</vmax>
+      <d>339</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T09:30:00</data>
+      <v>1.1</v>
+      <vmax>2.2</vmax>
+      <d>352</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T09:45:00</data>
+      <v>1.1</v>
+      <vmax>2.6</vmax>
+      <d>338</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T10:00:00</data>
+      <v>1.6</v>
+      <vmax>3.2</vmax>
+      <d>349</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T10:15:00</data>
+      <v>1.6</v>
+      <vmax>3.1</vmax>
+      <d>333</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T10:30:00</data>
+      <v>2.8</v>
+      <vmax>4.7</vmax>
+      <d>332</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T10:45:00</data>
+      <v>2.6</v>
+      <vmax>4.7</vmax>
+      <d>338</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T11:00:00</data>
+      <v>2.5</v>
+      <vmax>4</vmax>
+      <d>331</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T11:15:00</data>
+      <v>1.8</v>
+      <vmax>5.2</vmax>
+      <d>332</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T11:30:00</data>
+      <v>1.7</v>
+      <vmax>3.5</vmax>
+      <d>324</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T11:45:00</data>
+      <v>2.4</v>
+      <vmax>3.6</vmax>
+      <d>324</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T12:00:00</data>
+      <v>2.3</v>
+      <vmax>3.5</vmax>
+      <d>319</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T12:15:00</data>
+      <v>1.8</v>
+      <vmax>3.9</vmax>
+      <d>342</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T12:30:00</data>
+      <v>2.3</v>
+      <vmax>3.7</vmax>
+      <d>325</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T12:45:00</data>
+      <v>2.2</v>
+      <vmax>3.7</vmax>
+      <d>326</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T13:00:00</data>
+      <v>2.1</v>
+      <vmax>4.5</vmax>
+      <d>329</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T13:15:00</data>
+      <v>2</v>
+      <vmax>3.7</vmax>
+      <d>310</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T13:30:00</data>
+      <v>1.7</v>
+      <vmax>3.4</vmax>
+      <d>330</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T13:45:00</data>
+      <v>1.4</v>
+      <vmax>3.5</vmax>
+      <d>324</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T14:00:00</data>
+      <v>1.6</v>
+      <vmax>3.2</vmax>
+      <d>317</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T14:15:00</data>
+      <v>2</v>
+      <vmax>3.6</vmax>
+      <d>311</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T14:30:00</data>
+      <v>1.5</v>
+      <vmax>3.7</vmax>
+      <d>305</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T14:45:00</data>
+      <v>1.4</v>
+      <vmax>3.6</vmax>
+      <d>311</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T15:00:00</data>
+      <v>1.7</v>
+      <vmax>2.7</vmax>
+      <d>299</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T15:15:00</data>
+      <v>1.6</v>
+      <vmax>2.6</vmax>
+      <d>307</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T15:30:00</data>
+      <v>1.2</v>
+      <vmax>1.8</vmax>
+      <d>329</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T15:45:00</data>
+      <v>0.8</v>
+      <vmax>1.2</vmax>
+      <d>352</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T16:00:00</data>
+      <v>0.9</v>
+      <vmax>1.5</vmax>
+      <d>19</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T16:15:00</data>
+      <v>1.6</v>
+      <vmax>1.7</vmax>
+      <d>49</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T16:30:00</data>
+      <v>1.5</v>
+      <vmax>1.7</vmax>
+      <d>42</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T16:45:00</data>
+      <v>1.7</v>
+      <vmax>2.1</vmax>
+      <d>52</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T17:00:00</data>
+      <v>1.4</v>
+      <vmax>1.6</vmax>
+      <d>50</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T17:15:00</data>
+      <v>1.4</v>
+      <vmax>1.9</vmax>
+      <d>53</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T17:30:00</data>
+      <v>1.6</v>
+      <vmax>2.1</vmax>
+      <d>43</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T17:45:00</data>
+      <v>1.4</v>
+      <vmax>2</vmax>
+      <d>47</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T18:00:00</data>
+      <v>1.4</v>
+      <vmax>1.9</vmax>
+      <d>49</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T18:15:00</data>
+      <v>1.7</v>
+      <vmax>2.5</vmax>
+      <d>31</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T18:30:00</data>
+      <v>1.8</v>
+      <vmax>2.3</vmax>
+      <d>43</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T18:45:00</data>
+      <v>1.8</v>
+      <vmax>2.6</vmax>
+      <d>35</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T19:00:00</data>
+      <v>2</v>
+      <vmax>2.7</vmax>
+      <d>37</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T19:15:00</data>
+      <v>2.5</v>
+      <vmax>3.3</vmax>
+      <d>48</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T19:30:00</data>
+      <v>2</v>
+      <vmax>2.7</vmax>
+      <d>43</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T19:45:00</data>
+      <v>1.9</v>
+      <vmax>2.4</vmax>
+      <d>33</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T20:00:00</data>
+      <v>1.9</v>
+      <vmax>2.7</vmax>
+      <d>33</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T20:15:00</data>
+      <v>1.8</v>
+      <vmax>3.3</vmax>
+      <d>24</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T20:30:00</data>
+      <v>2.1</v>
+      <vmax>2.8</vmax>
+      <d>29</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T20:45:00</data>
+      <v>1.4</v>
+      <vmax>2.6</vmax>
+      <d>48</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T21:00:00</data>
+      <v>1.3</v>
+      <vmax>2.2</vmax>
+      <d>42</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T21:15:00</data>
+      <v>1.9</v>
+      <vmax>2.7</vmax>
+      <d>32</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T21:30:00</data>
+      <v>1.9</v>
+      <vmax>3</vmax>
+      <d>26</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T21:45:00</data>
+      <v>1.5</v>
+      <vmax>2.3</vmax>
+      <d>30</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T22:00:00</data>
+      <v>1.5</v>
+      <vmax>2.3</vmax>
+      <d>15</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T22:15:00</data>
+      <v>1.9</v>
+      <vmax>2.6</vmax>
+      <d>28</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T22:30:00</data>
+      <v>1.9</v>
+      <vmax>2.5</vmax>
+      <d>32</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T22:45:00</data>
+      <v>1.3</v>
+      <vmax>2</vmax>
+      <d>36</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T23:00:00</data>
+      <v>1.6</v>
+      <vmax>2.2</vmax>
+      <d>51</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T23:15:00</data>
+      <v>2.1</v>
+      <vmax>3</vmax>
+      <d>41</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T23:30:00</data>
+      <v>2</v>
+      <vmax>2.9</vmax>
+      <d>38</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-04T23:45:00</data>
+      <v>1.9</v>
+      <vmax>3.6</vmax>
+      <d>46</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T00:00:00</data>
+      <v>1.7</v>
+      <vmax>2.7</vmax>
+      <d>18</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T00:15:00</data>
+      <v>1.8</v>
+      <vmax>3</vmax>
+      <d>31</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T00:30:00</data>
+      <v>2.2</v>
+      <vmax>3.2</vmax>
+      <d>33</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T00:45:00</data>
+      <v>2.4</v>
+      <vmax>3.9</vmax>
+      <d>44</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T01:00:00</data>
+      <v>1.9</v>
+      <vmax>2.6</vmax>
+      <d>25</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T01:15:00</data>
+      <v>0.9</v>
+      <vmax>2.4</vmax>
+      <d>43</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T01:30:00</data>
+      <v>1.5</v>
+      <vmax>2.9</vmax>
+      <d>20</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T01:45:00</data>
+      <v>2.3</v>
+      <vmax>3.7</vmax>
+      <d>42</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T02:00:00</data>
+      <v>2.6</v>
+      <vmax>4.2</vmax>
+      <d>30</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T02:15:00</data>
+      <v>2.2</v>
+      <vmax>3.9</vmax>
+      <d>359</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T02:30:00</data>
+      <v>1.8</v>
+      <vmax>3.8</vmax>
+      <d>21</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T02:45:00</data>
+      <v>2.6</v>
+      <vmax>3.6</vmax>
+      <d>44</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T03:00:00</data>
+      <v>2.2</v>
+      <vmax>3.4</vmax>
+      <d>26</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T03:15:00</data>
+      <v>2</v>
+      <vmax>3.6</vmax>
+      <d>359</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T03:30:00</data>
+      <v>1.5</v>
+      <vmax>2.5</vmax>
+      <d>14</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T03:45:00</data>
+      <v>1</v>
+      <vmax>2.3</vmax>
+      <d>357</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T04:00:00</data>
+      <v>1.1</v>
+      <vmax>2.7</vmax>
+      <d>34</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T04:15:00</data>
+      <v>1.7</v>
+      <vmax>2.7</vmax>
+      <d>39</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T04:30:00</data>
+      <v>1.9</v>
+      <vmax>3.8</vmax>
+      <d>24</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T04:45:00</data>
+      <v>1.9</v>
+      <vmax>3.9</vmax>
+      <d>350</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T05:00:00</data>
+      <v>1.8</v>
+      <vmax>3</vmax>
+      <d>1</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T05:15:00</data>
+      <v>2.4</v>
+      <vmax>3.4</vmax>
+      <d>31</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T05:30:00</data>
+      <v>2.5</v>
+      <vmax>3.8</vmax>
+      <d>14</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T05:45:00</data>
+      <v>2.1</v>
+      <vmax>3.5</vmax>
+      <d>49</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T06:00:00</data>
+      <v>2.2</v>
+      <vmax>3.1</vmax>
+      <d>39</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T06:15:00</data>
+      <v>1.9</v>
+      <vmax>3.1</vmax>
+      <d>37</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T06:30:00</data>
+      <v>1.8</v>
+      <vmax>2.7</vmax>
+      <d>2</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T06:45:00</data>
+      <v>1.8</v>
+      <vmax>2.8</vmax>
+      <d>33</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T07:00:00</data>
+      <v>1.9</v>
+      <vmax>2.3</vmax>
+      <d>31</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T07:15:00</data>
+      <v>1.9</v>
+      <vmax>3.2</vmax>
+      <d>32</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T07:30:00</data>
+      <v>2.3</v>
+      <vmax>3.7</vmax>
+      <d>7</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T07:45:00</data>
+      <v>2.1</v>
+      <vmax>3.5</vmax>
+      <d>335</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T08:00:00</data>
+      <v>1.8</v>
+      <vmax>3.5</vmax>
+      <d>356</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T08:15:00</data>
+      <v>2.6</v>
+      <vmax>3.8</vmax>
+      <d>47</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T08:30:00</data>
+      <v>1.6</v>
+      <vmax>2.3</vmax>
+      <d>36</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T08:45:00</data>
+      <v>1.4</v>
+      <vmax>2.7</vmax>
+      <d>0</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T09:00:00</data>
+      <v>1.3</v>
+      <vmax>2.3</vmax>
+      <d>2</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T09:15:00</data>
+      <v>1</v>
+      <vmax>1.5</vmax>
+      <d>28</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T09:30:00</data>
+      <v>1.1</v>
+      <vmax>2.9</vmax>
+      <d>348</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T09:45:00</data>
+      <v>1.2</v>
+      <vmax>2.7</vmax>
+      <d>19</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T10:00:00</data>
+      <v>0.8</v>
+      <vmax>1.6</vmax>
+      <d>127</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T10:15:00</data>
+      <v>1.9</v>
+      <vmax>4</vmax>
+      <d>336</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T10:30:00</data>
+      <v>1.1</v>
+      <vmax>2.2</vmax>
+      <d>335</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T10:45:00</data>
+      <v>2.3</v>
+      <vmax>4.6</vmax>
+      <d>320</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T11:00:00</data>
+      <v>1</v>
+      <vmax>1.9</vmax>
+      <d>312</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T11:15:00</data>
+      <v>0.7</v>
+      <vmax>1.7</vmax>
+      <d>116</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T11:45:00</data>
+      <v>1.6</v>
+      <vmax>4</vmax>
+      <d>314</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T12:00:00</data>
+      <v>1.1</v>
+      <vmax>2.2</vmax>
+      <d>322</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T12:15:00</data>
+      <v>1.4</v>
+      <vmax>2.4</vmax>
+      <d>309</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T12:30:00</data>
+      <v>1.4</v>
+      <vmax>2.9</vmax>
+      <d>304</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T12:45:00</data>
+      <v>1.2</v>
+      <vmax>3</vmax>
+      <d>330</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T13:00:00</data>
+      <v>1.4</v>
+      <vmax>2.3</vmax>
+      <d>316</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T13:15:00</data>
+      <v>1.6</v>
+      <vmax>3.2</vmax>
+      <d>297</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T13:30:00</data>
+      <v>0.9</v>
+      <vmax>1.9</vmax>
+      <d>296</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T13:45:00</data>
+      <v>1.9</v>
+      <vmax>2.8</vmax>
+      <d>282</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T14:00:00</data>
+      <v>1.3</v>
+      <vmax>3</vmax>
+      <d>305</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T14:15:00</data>
+      <v>1.2</v>
+      <vmax>3</vmax>
+      <d>311</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T14:30:00</data>
+      <v>1.7</v>
+      <vmax>2.5</vmax>
+      <d>284</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T14:45:00</data>
+      <v>1.4</v>
+      <vmax>2.5</vmax>
+      <d>277</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T15:00:00</data>
+      <v>1.1</v>
+      <vmax>2.1</vmax>
+      <d>308</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T15:15:00</data>
+      <v>1</v>
+      <vmax>1.7</vmax>
+      <d>309</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T15:30:00</data>
+      <v>1.2</v>
+      <vmax>1.7</vmax>
+      <d>307</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T15:45:00</data>
+      <v>0.6</v>
+      <vmax>1.7</vmax>
+      <d>18</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T16:15:00</data>
+      <v>0.6</v>
+      <vmax>0.9</vmax>
+      <d>25</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T16:30:00</data>
+      <v>0.8</v>
+      <vmax>1.1</vmax>
+      <d>39</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T16:45:00</data>
+      <v>1.1</v>
+      <vmax>1.5</vmax>
+      <d>54</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T17:00:00</data>
+      <v>1</v>
+      <vmax>1.6</vmax>
+      <d>42</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T17:15:00</data>
+      <v>1.3</v>
+      <vmax>1.6</vmax>
+      <d>30</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T17:30:00</data>
+      <v>1.4</v>
+      <vmax>1.7</vmax>
+      <d>48</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T17:45:00</data>
+      <v>1.4</v>
+      <vmax>1.9</vmax>
+      <d>44</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T18:00:00</data>
+      <v>1.9</v>
+      <vmax>2.2</vmax>
+      <d>39</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T18:15:00</data>
+      <v>1.4</v>
+      <vmax>1.9</vmax>
+      <d>49</d>
+    </vento_al_suolo>
+    <vento_al_suolo UM_VV="m/s" UM_VVMAX="m/s" UM_DV="gN">
+      <data>2026-12-05T18:30:00</data>
+      <v>1.7</v>
+      <vmax>2</vmax>
+      <d>37</d>
+    </vento_al_suolo>
+  </venti>
+  <radiazione>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T00:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T00:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T00:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T00:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T01:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T01:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T01:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T01:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T02:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T02:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T02:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T02:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T03:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T03:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T03:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T03:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T04:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T04:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T04:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T04:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T05:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T05:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T05:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T05:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T06:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T06:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T06:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T06:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T07:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T07:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T07:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T07:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T08:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T08:15:00</data>
+      <rsg>2</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T08:30:00</data>
+      <rsg>18</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T08:45:00</data>
+      <rsg>22</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T09:00:00</data>
+      <rsg>25</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T09:15:00</data>
+      <rsg>29</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T09:30:00</data>
+      <rsg>81</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T09:45:00</data>
+      <rsg>234</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T10:00:00</data>
+      <rsg>266</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T10:15:00</data>
+      <rsg>296</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T10:30:00</data>
+      <rsg>325</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T10:45:00</data>
+      <rsg>350</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T11:00:00</data>
+      <rsg>371</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T11:15:00</data>
+      <rsg>388</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T11:30:00</data>
+      <rsg>401</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T11:45:00</data>
+      <rsg>412</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T12:00:00</data>
+      <rsg>420</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T12:15:00</data>
+      <rsg>423</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T12:30:00</data>
+      <rsg>423</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T12:45:00</data>
+      <rsg>419</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T13:00:00</data>
+      <rsg>412</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T13:15:00</data>
+      <rsg>403</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T13:30:00</data>
+      <rsg>387</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T13:45:00</data>
+      <rsg>370</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T14:00:00</data>
+      <rsg>348</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T14:15:00</data>
+      <rsg>324</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T14:30:00</data>
+      <rsg>296</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T14:45:00</data>
+      <rsg>266</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T15:00:00</data>
+      <rsg>232</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T15:15:00</data>
+      <rsg>145</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T15:30:00</data>
+      <rsg>25</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T15:45:00</data>
+      <rsg>20</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T16:00:00</data>
+      <rsg>14</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T16:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T16:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T16:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T17:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T17:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T17:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T17:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T18:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T18:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T18:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T18:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T19:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T19:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T19:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T19:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T20:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T20:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T20:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T20:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T21:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T21:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T21:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T21:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T22:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T22:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T22:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T22:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T23:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T23:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T23:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-04T23:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T00:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T00:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T00:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T00:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T01:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T01:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T01:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T01:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T02:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T02:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T02:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T02:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T03:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T03:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T03:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T03:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T04:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T04:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T04:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T04:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T05:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T05:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T05:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T05:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T06:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T06:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T06:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T06:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T07:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T07:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T07:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T07:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T08:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T08:15:00</data>
+      <rsg>1</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T08:30:00</data>
+      <rsg>17</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T08:45:00</data>
+      <rsg>21</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T09:00:00</data>
+      <rsg>25</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T09:15:00</data>
+      <rsg>28</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T09:30:00</data>
+      <rsg>65</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T09:45:00</data>
+      <rsg>223</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T10:00:00</data>
+      <rsg>257</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T10:15:00</data>
+      <rsg>278</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T10:30:00</data>
+      <rsg>310</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T10:45:00</data>
+      <rsg>307</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T11:00:00</data>
+      <rsg>347</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T11:15:00</data>
+      <rsg>390</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T11:30:00</data>
+      <rsg>391</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T11:45:00</data>
+      <rsg>400</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T12:00:00</data>
+      <rsg>405</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T12:15:00</data>
+      <rsg>408</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T12:30:00</data>
+      <rsg>407</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T12:45:00</data>
+      <rsg>405</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T13:00:00</data>
+      <rsg>396</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T13:15:00</data>
+      <rsg>386</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T13:30:00</data>
+      <rsg>370</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T13:45:00</data>
+      <rsg>353</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T14:00:00</data>
+      <rsg>333</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T14:15:00</data>
+      <rsg>310</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T14:30:00</data>
+      <rsg>282</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T14:45:00</data>
+      <rsg>253</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T15:00:00</data>
+      <rsg>219</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T15:15:00</data>
+      <rsg>135</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T15:30:00</data>
+      <rsg>25</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T15:45:00</data>
+      <rsg>20</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T16:00:00</data>
+      <rsg>10</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T16:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T16:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T16:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T17:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T17:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T17:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T17:45:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T18:00:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T18:15:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+    <radiazioneglobale UM="W/mq">
+      <data>2026-12-05T18:30:00</data>
+      <rsg>0</rsg>
+    </radiazioneglobale>
+  </radiazione>
+  <umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T00:00:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T00:15:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T00:30:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T00:45:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T01:00:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T01:15:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T01:30:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T01:45:00</data>
+      <rh>67</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T02:00:00</data>
+      <rh>67</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T02:15:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T02:30:00</data>
+      <rh>67</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T02:45:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T03:00:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T03:15:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T03:30:00</data>
+      <rh>67</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T03:45:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T04:00:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T04:15:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T04:30:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T04:45:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T05:00:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T05:15:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T05:30:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T05:45:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T06:00:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T06:15:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T06:30:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T06:45:00</data>
+      <rh>70</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T07:00:00</data>
+      <rh>71</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T07:15:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T07:30:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T07:45:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T08:00:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T08:15:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T08:30:00</data>
+      <rh>70</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T08:45:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T09:00:00</data>
+      <rh>69</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T09:15:00</data>
+      <rh>68</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T09:30:00</data>
+      <rh>67</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T09:45:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T10:00:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T10:15:00</data>
+      <rh>58</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T10:30:00</data>
+      <rh>57</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T10:45:00</data>
+      <rh>57</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T11:00:00</data>
+      <rh>55</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T11:15:00</data>
+      <rh>53</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T11:30:00</data>
+      <rh>51</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T11:45:00</data>
+      <rh>50</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T12:00:00</data>
+      <rh>50</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T12:15:00</data>
+      <rh>48</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T12:30:00</data>
+      <rh>47</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T12:45:00</data>
+      <rh>46</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T13:00:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T13:15:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T13:30:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T13:45:00</data>
+      <rh>43</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T14:00:00</data>
+      <rh>41</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T14:15:00</data>
+      <rh>41</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T14:30:00</data>
+      <rh>40</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T14:45:00</data>
+      <rh>39</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T15:00:00</data>
+      <rh>39</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T15:15:00</data>
+      <rh>40</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T15:30:00</data>
+      <rh>42</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T15:45:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T16:00:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T16:15:00</data>
+      <rh>48</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T16:30:00</data>
+      <rh>51</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T16:45:00</data>
+      <rh>53</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T17:00:00</data>
+      <rh>55</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T17:15:00</data>
+      <rh>55</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T17:30:00</data>
+      <rh>54</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T17:45:00</data>
+      <rh>56</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T18:00:00</data>
+      <rh>57</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T18:15:00</data>
+      <rh>55</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T18:30:00</data>
+      <rh>57</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T18:45:00</data>
+      <rh>58</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T19:00:00</data>
+      <rh>57</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T19:15:00</data>
+      <rh>58</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T19:30:00</data>
+      <rh>58</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T19:45:00</data>
+      <rh>59</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T20:00:00</data>
+      <rh>58</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T20:15:00</data>
+      <rh>58</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T20:30:00</data>
+      <rh>58</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T20:45:00</data>
+      <rh>59</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T21:00:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T21:15:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T21:30:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T21:45:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T22:00:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T22:15:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T22:30:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T22:45:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T23:00:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T23:15:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T23:30:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-04T23:45:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T00:00:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T00:15:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T00:30:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T00:45:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T01:00:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T01:15:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T01:30:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T01:45:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T02:00:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T02:15:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T02:30:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T02:45:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T03:00:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T03:15:00</data>
+      <rh>60</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T03:30:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T03:45:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T04:00:00</data>
+      <rh>65</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T04:15:00</data>
+      <rh>65</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T04:30:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T04:45:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T05:00:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T05:15:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T05:30:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T05:45:00</data>
+      <rh>63</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T06:00:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T06:15:00</data>
+      <rh>62</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T06:30:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T06:45:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T07:00:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T07:15:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T07:30:00</data>
+      <rh>63</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T07:45:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T08:00:00</data>
+      <rh>65</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T08:15:00</data>
+      <rh>65</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T08:30:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T08:45:00</data>
+      <rh>67</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T09:00:00</data>
+      <rh>66</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T09:15:00</data>
+      <rh>64</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T09:30:00</data>
+      <rh>65</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T09:45:00</data>
+      <rh>63</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T10:00:00</data>
+      <rh>61</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T10:15:00</data>
+      <rh>57</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T10:30:00</data>
+      <rh>54</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T10:45:00</data>
+      <rh>52</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T11:00:00</data>
+      <rh>54</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T11:15:00</data>
+      <rh>53</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T11:30:00</data>
+      <rh>49</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T11:45:00</data>
+      <rh>47</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T12:00:00</data>
+      <rh>49</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T12:15:00</data>
+      <rh>48</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T12:30:00</data>
+      <rh>48</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T12:45:00</data>
+      <rh>46</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T13:00:00</data>
+      <rh>46</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T13:15:00</data>
+      <rh>46</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T13:30:00</data>
+      <rh>46</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T13:45:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T14:00:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T14:15:00</data>
+      <rh>44</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T14:30:00</data>
+      <rh>43</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T14:45:00</data>
+      <rh>43</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T15:00:00</data>
+      <rh>43</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T15:15:00</data>
+      <rh>43</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T15:30:00</data>
+      <rh>45</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T15:45:00</data>
+      <rh>46</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T16:00:00</data>
+      <rh>49</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T16:15:00</data>
+      <rh>52</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T16:30:00</data>
+      <rh>53</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T16:45:00</data>
+      <rh>55</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T17:00:00</data>
+      <rh>56</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T17:15:00</data>
+      <rh>56</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T17:30:00</data>
+      <rh>55</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T17:45:00</data>
+      <rh>56</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T18:00:00</data>
+      <rh>56</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T18:15:00</data>
+      <rh>56</rh>
+    </umidita_relativa>
+    <umidita_relativa UM="%">
+      <data>2026-12-05T18:30:00</data>
+      <rh>56</rh>
+    </umidita_relativa>
+  </umidita_relativa>
+</datiOggi>
