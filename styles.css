@@ -1,10 +1,10 @@
 :root {
   --bg: #f1f5f9; --fg: #0f172a; --card: #ffffff; --muted: #64748b; --accent: #2563eb;
-  --warn-bg: #fef3c7; --warn-fg: #92400e; --grid: rgba(15, 23, 42, .08);
+  --on-accent: #fff; --warn-bg: #fef3c7; --warn-fg: #92400e; --grid: rgba(15, 23, 42, .08);
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0f172a; --fg: #e2e8f0; --card: #1e293b; --muted: #94a3b8; --accent: #60a5fa;
+  :root { --bg: #0f172a; --fg: #e2e8f0; --card: #1e293b; --muted: #94a3b8; --accent: #60a5fa; --on-accent: #0f172a;
     --warn-bg: #422006; --warn-fg: #fde68a; --grid: rgba(226, 232, 240, .1); }
 }
 * { box-sizing: border-box; }
@@ -49,5 +49,5 @@ nav { position: fixed; left: 50%; transform: translateX(-50%);
 nav button { border: 0; background: none; color: var(--muted); font: inherit; font-weight: 600;
   font-size: .95rem; padding: 10px 22px; border-radius: 999px; display: flex; align-items: center;
   gap: 8px; cursor: pointer; transition: background .2s, color .2s; -webkit-tap-highlight-color: transparent; }
-nav button.active { background: var(--accent); color: #fff; box-shadow: 0 2px 8px rgba(37, 99, 235, .35); }
+nav button.active { background: var(--accent); color: var(--on-accent); box-shadow: 0 2px 8px rgba(37, 99, 235, .35); }
 nav button:not(.active):active { background: var(--grid); }
