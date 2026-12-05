@@ -145,13 +145,14 @@ function render() {
 }
 
 // ---------- UI wiring ----------
-document.querySelectorAll('nav button').forEach((b) =>
-  b.addEventListener('click', () => {
-    document.querySelectorAll('nav button').forEach((x) => x.classList.toggle('active', x === b));
-    document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t.id === b.dataset.tab));
-    renderCharts();
-  })
-);
+function showTab(id) {
+  document.querySelectorAll('nav button').forEach((x) => x.classList.toggle('active', x.dataset.tab === id));
+  document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t.id === id));
+  history.replaceState(null, '', id === 'tab-charts' ? '#grafici' : location.pathname);
+  renderCharts();
+}
+document.querySelectorAll('nav button').forEach((b) => b.addEventListener('click', () => showTab(b.dataset.tab)));
+if (location.hash === '#grafici') showTab('tab-charts');
 $('refresh').addEventListener('click', load);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
 let resizeTimer;
