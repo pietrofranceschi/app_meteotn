@@ -94,7 +94,7 @@ function chartSpecs() {
   const w = data.wind;
   return [
     { id: 'c-temp', x: secs(data.temp), series: [{ label: 'Temp °C', stroke: '#ef4444', width: 2, ys: data.temp.map((p) => p.y) }] },
-    { id: 'c-rain', x: secs(data.rain), bars: true, series: [{ label: 'Pioggia mm', stroke: '#3b82f6', fill: '#3b82f6aa', ys: data.rain.map((p) => p.y) }] },
+    { id: 'c-rain', x: secs(data.rain), bars: true, yRange: (u, min, max) => [0, Math.max(1, max)], series: [{ label: 'Pioggia mm', stroke: '#3b82f6', fill: '#3b82f6aa', ys: data.rain.map((p) => p.y) }] },
     { id: 'c-rh', x: secs(data.rh), series: [{ label: 'UR %', stroke: '#14b8a6', width: 2, ys: data.rh.map((p) => p.y) }] },
     { id: 'c-wind', x: secs(w), series: [
       { label: 'Vento', stroke: '#8b5cf6', width: 2, ys: w.map((p) => kmh(p.v)) },
@@ -115,10 +115,10 @@ function renderCharts() {
     const el = $(spec.id);
     el.innerHTML = '';
     const opts = {
-      width: el.clientWidth - 4,
+      width: Math.floor(el.getBoundingClientRect().width) - 4,
       height: 180,
       cursor: { drag: { x: false, y: false } },
-      scales: { x: { time: true } },
+      scales: { x: { time: true }, ...(spec.yRange ? { y: { range: spec.yRange } } : {}) },
       axes: [
         { stroke: fg, grid, ticks: grid, values: (u, ts) => ts.map((t) => {
           const d = new Date(t * 1000);
@@ -127,7 +127,7 @@ function renderCharts() {
         { stroke: fg, grid, ticks: grid, size: 42 },
       ],
       series: [
-        { value: (u, t) => (t == null ? '' : new Date(t * 1000).toLocaleString('it-IT', { weekday: 'short', hour: '2-digit', minute: '2-digit' })) },
+        { label: 'Ora', value: (u, t) => (t == null ? '' : new Date(t * 1000).toLocaleString('it-IT', { weekday: 'short', hour: '2-digit', minute: '2-digit' })) },
         ...spec.series.map((s) => ({
           label: s.label, stroke: s.stroke, fill: s.fill, width: s.width ?? 1, dash: s.dash,
           paths: spec.bars ? bars : undefined, points: { show: false },
